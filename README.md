@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Sajal Mahnoor 👋
 
-<!--
-**sajalmah2006-collab/sajalmah2006-collab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a BSAI student at the University of Wah and a graphic designer. I create Canva invitations and templates, and I run GOLDDREAMSM, my digital design shop.
 
-Here are some ideas to get you started:
+## Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Canva
+- Graphic design
+- C++
+- Java
+- MySQL basics (from my coursework)
+
+## Find me online
+
+- Behance: https://www.behance.net/sajalmahnoor1
+- Fiverr: https://www.fiverr.com/sajalmahnoor
+
+Thanks for visiting my profile!
